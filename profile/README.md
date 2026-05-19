@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile/TraceVerseLogo.png" alt="TraceVerse" width="200">
+  <img src="https://raw.githubusercontent.com/TraceVerse-Enterprise/.github/main/profile/TraceVerseLogo.png" alt="TraceVerse" width="200">
 </p>
 
 <h1 align="center">TraceVerse</h1>
